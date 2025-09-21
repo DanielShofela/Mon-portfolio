@@ -1,32 +1,32 @@
 /* Base styles and variables */
 :root {
-    --primary-color: #2563eb;
-    --secondary-color: #3b82f6;
-    --accent-color: #60a5fa;
-    --gradient-start: #2563eb;
-    --gradient-end: #4f46e5;
-    --background-color: #ffffff;
-    --text-color: #1e293b;
-    --text-light: #64748b;
-    --card-background: #f8fafc;
-    --card-hover: #f1f5f9;
-    --shadow-color: rgba(0, 0, 0, 0.08);
-    --success-color: #059669;
+    --primary-color: #007BFF; /* Bleu vif */
+    --secondary-color: #6C757D; /* Gris neutre */
+    --accent-color: #FF6B6B; /* Corail vibrant */
+    --gradient-start: #007BFF;
+    --gradient-end: #0056b3;
+    --background-color: #F8F9FA; /* Blanc cassé */
+    --text-color: #212529; /* Noir doux */
+    --text-light: #6C757D; /* Gris clair */
+    --card-background: #FFFFFF; /* Blanc pur */
+    --card-hover: #F1F3F5;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --success-color: #28A745; /* Vert */
     --section-padding: 8rem 0;
     --border-radius: 12px;
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 [data-theme="dark"] {
-    --primary-color: #38bdf8;
-    --secondary-color: #0ea5e9;
-    --accent-color: #0284c7;
-    --background-color: #0f172a;
-    --text-color: #f1f5f9;
-    --text-light: #cbd5e1;
-    --card-background: #1e293b;
-    --shadow-color: rgba(0, 0, 0, 0.3);
-    --success-color: #34d399;
+    --primary-color: #00A1FF; /* Bleu plus clair pour le mode sombre */
+    --secondary-color: #ADB5BD;
+    --accent-color: #FF8787;
+    --background-color: #121212; /* Noir profond */
+    --text-color: #E9ECEF; /* Blanc cassé */
+    --text-light: #ADB5BD;
+    --card-background: #1E1E1E; /* Gris foncé pour les cartes */
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    --success-color: #34D399;
 }
 
 * {
@@ -42,7 +42,7 @@ html, body {
 }
 
 body {
-    font-family: 'Inter', 'Segoe UI', sans-serif;
+    font-family: 'Poppins', sans-serif;
     line-height: 1.6;
     color: var(--text-color);
     background-color: var(--background-color);
@@ -65,10 +65,10 @@ nav {
     position: fixed;
     width: 100%;
     top: 0;
-    background-color: rgba(var(--background-color), 0.8);
-    backdrop-filter: blur(10px);
+    background-color: rgba(var(--background-color), 0.5);
+    backdrop-filter: blur(16px);
     z-index: 1000;
-    box-shadow: 0 4px 6px -1px var(--shadow-color);
+    box-shadow: 0 2px 10px var(--shadow-color);
 }
 
 /* Burger Menu */
@@ -387,8 +387,8 @@ nav {
 .skill-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-    gap: clamp(1rem, 3vw, 2rem);
-    padding: 0 min(5%, 2rem);
+    gap: 2rem;
+    padding: 0 1rem;
     margin: 0 auto;
     max-width: 1200px;
     width: 100%;
@@ -396,11 +396,12 @@ nav {
 
 .skill-card {
     background: var(--card-background);
-    padding: 2rem;
+    padding: 2.5rem;
     border-radius: 16px;
     text-align: center;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 6px -1px var(--shadow-color);
+    box-shadow: 0 4px 12px var(--shadow-color);
+    border: 1px solid var(--card-hover);
 }
 
 .skill-card:hover {
@@ -438,8 +439,8 @@ nav {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 2rem;
     padding: 0 1rem;
     margin: 0 auto;
     max-width: 1400px;
@@ -448,19 +449,18 @@ nav {
 }
 
 .project-card {
-    background: var(--background-color);
-    border-radius: 20px;
+    background: var(--card-background);
+    border-radius: 16px;
     overflow: hidden;
-    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    box-shadow: 0 4px 6px -1px var(--shadow-color),
-                0 2px 4px -1px var(--shadow-color);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px var(--shadow-color);
+    border: 1px solid var(--card-hover);
     position: relative;
 }
 
 .project-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 20px 25px -5px var(--shadow-color),
-                0 10px 10px -5px var(--shadow-color);
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px var(--shadow-color);
 }
 
 .project-image {

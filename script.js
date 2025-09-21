@@ -136,7 +136,7 @@ function createProjectCard(project) {
         : '';
 
     return `
-        <div class="project-card">
+        <div class="project-card" data-aos="fade-up">
             <div class="project-image">
                 <img src="${project.image}" alt="${project.title}">
                 <div class="project-overlay"></div>
@@ -215,6 +215,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initTheme();
     displayProjects();
     initBurgerMenu();
+    AOS.init();
 });
 
 // Fonction pour ajouter un nouveau projet

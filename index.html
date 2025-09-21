@@ -5,8 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio de Shofela</title>
     <link rel="icon" type="image/png" href="icone.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 <body>
     <header>
@@ -54,43 +58,43 @@
         </section>
 
         <section id="about" class="about">
-            <div class="section-title">
+            <div class="section-title" data-aos="fade-up">
                 <h2>À Propos</h2>
             </div>
             <div class="about-content">
                 <div class="skills">
                     <div class="skill-cards">
-                        <div class="skill-card">
+                        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
                             <i class="fas fa-chart-line"></i>
                             <h4>Analyse Commerciale</h4>
                             <p>Power BI, Tableau, Excel</p>
                             <p>KPI, Reporting, Analytics</p>
                         </div>
-                        <div class="skill-card">
+                        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
                             <i class="fas fa-project-diagram"></i>
                             <h4>Gestion de Projet Digital</h4>
                             <p>Méthodologies Agiles</p>
                             <p>Transformation Digitale</p>
                         </div>
-                        <div class="skill-card">
+                        <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
                             <i class="fas fa-database"></i>
                             <h4>Data & Analytics</h4>
                             <p>Python (Pandas, Scikit-learn)</p>
                             <p>SQL, Business Intelligence</p>
                         </div>
-                        <div class="skill-card">
+                        <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
                             <i class="fas fa-cloud"></i>
                             <h4>Cloud & DevOps</h4>
                             <p>AWS, Git</p>
                             <p> Automatisation</p>
                         </div>
-                        <div class="skill-card">
+                        <div class="skill-card" data-aos="fade-up" data-aos-delay="500">
                             <i class="fas fa-users"></i>
                             <h4>Communication Digitale</h4>
                             <p>Coordination d'équipe</p>
                             <p>Animation de communauté</p>
                         </div>
-                        <div class="skill-card">
+                        <div class="skill-card" data-aos="fade-up" data-aos-delay="600">
                             <i class="fas fa-code"></i>
                             <h4>Développement</h4>
                             <p>PHP, API REST</p>
@@ -102,7 +106,7 @@
         </section>
 
         <section id="projets" class="projects">
-            <div class="section-title">
+            <div class="section-title" data-aos="fade-up">
                 <h2>Projets Récents</h2>
             </div>
             <div class="project-grid">
@@ -111,10 +115,10 @@
         </section>
 
         <section id="contact" class="contact">
-            <div class="section-title">
+            <div class="section-title" data-aos="fade-up">
                 <h2>Contact</h2>
             </div>
-            <form id="contact-form" action="#" method="POST">
+            <form id="contact-form" action="#" method="POST" data-aos="fade-up">
                 <div class="form-group">
                     <label for="name">Nom</label>
                     <input type="text" id="name" name="name" required>
@@ -144,6 +148,7 @@
         <p>&copy; 2025 Daniel Shofela. Tous droits réservés.</p>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
